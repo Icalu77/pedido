@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedido para minha namorada</title>
+</head>
+<style>
+    body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    background-color: rgb(255, 202, 242);
+}
+
+.botoes{
+    display: flex;
+    gap: 20px;
+    
+}
+
+#nao{
+    padding: 10px 30px;
+    background-color: rgb(255, 105, 217);
+    border: none;
+    border-radius: 50px;
+}
+.sim{
+    padding: 10px 30px;
+    background-color: rgb(255, 105, 217);
+    border: none;
+    border-radius: 50px;
+}
+</style>
+<body>
+
+<h1>Vai me dar por 1 min domingo?</h1>
+
+<div class="botoes">
+<button class="sim" onclick="mostrarFrase()">Sim</button>
+<button id="nao" onclick="mudarLugar()">Não</button>
+</div>
+
+<p id="mensagem"></p>
+
+<script>
+
+function mostrarFrase(){
+document.getElementById("mensagem").innerText = "Vou comprar a camisnha então!!! 😊";
+}
+
+function mudarLugar(){
+
+let botao = document.getElementById("nao");
+
+botao.style.position = "absolute";
+
+let x = Math.random() * (window.innerWidth - 100);
+let y = Math.random() * (window.innerHeight - 50);
+
+botao.style.left = x + "px";
+botao.style.top = y + "px";
+
+}
+
+</script>
+</body>
+</html>
